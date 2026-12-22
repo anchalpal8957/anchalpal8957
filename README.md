@@ -1,7 +1,7 @@
 # Hi, I'm Anchal Pal 👋  
 
 🎓 BCA (AIML) Student  
-💻 Python Developer | Data Science Enthusiast  
+💻 Python Developer | Data Science Enthusiast |  Data Analyst Enthusiast
 
 ---
 
@@ -14,7 +14,8 @@ I am a motivated fresher passionate about Python, Machine Learning, and real-wor
 - Python  
 - Pandas & NumPy  
 - Machine Learning  
-- SQL  
+- SQL
+- Power BI
 - Data Analysis  
 
 ---
@@ -23,6 +24,7 @@ I am a motivated fresher passionate about Python, Machine Learning, and real-wor
 - 🏠 House Price Prediction (Machine Learning Project)
 - 🎬 Movie Recommendation System
 - 📉 Customer Churn Prediction
+- 
 
 ---
 
